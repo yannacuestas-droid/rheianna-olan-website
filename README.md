@@ -1,2 +1,2 @@
-# rheianna-olan-website
+rheianna-olan-website
 my personal website
